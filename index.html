@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="gimal.js" defer></script>
+    <style>
+  @import url('gimal.css');
+    header{
+        background-color: #2a7a37;
+    }
+    </style>
+    <title>다도에 대하여</title>
+</head>
+<body>
+    <header>
+    <h1 id="title">다도에 대하여</h1> <hr>
+    </header>
+<img src="DADO1.jpg" alt="차 이미지" width="300">
+<audio src="dadobgm.mp3" controls></audio>
+<input type="button" value="배경색" onclick="changeColor()">
+    <main>
+        <nav>
+            <h2 class="bonmun">목차</h2>
+            <ul>
+                <li><a href="#justice">다도의 정의</a></li>
+                <li><a href="#history">다도의 역사</a></li>
+                <li><a href="#manner">각 나라별 다도 예절</a></li>
+            </ul>
+            </nav>
+        <hr>
+        <section id="justice">
+            <h2 class="bonmun">다도의 정의</h2>
+            <p class="nayong"> 다도는 차를 달여 손님에게 권하거나 마실 때의 예법이다. 차는 처음에 음료수나 약용으로 이용되다가 차차 기호식품화하면서 취미생활과 연결되었고, 일상생활의 도를 차를 마시는 ‘끽다’와 관련지으면서 다도로 발전했다. 중국에서 8세기 중엽 육우가 『다경』을 지으면서 다도가 등장하는데, 우리의 경우 19세기초 다도가 크게 일어나 초의선사가 지은 『동다송』이 나오기도 했다. 다도에는 찻잎을 따서 차를 제조하고, 차를 우려내는 좋은 물을 찾으며, 알맞게 우려내서 마시거나 대접하는 모든 과정에 특별한 의미를 부여하고 이 과정에 정성을 다해 정신수양을 이루는 것까지 포함된다.</p>
+        </section>
+        <hr>
+        <section id="history">
+            <h2 class="bonmun">다도의 역사</h2>
+            <p class="nayong">다도는 중국에서 시작되어 일본과 한국으로 전해졌습니다. 한국에서는 고려시대에 차 문화가 발전하였으며, 조선시대에는 다례와 다도 예법이 정착되었습니다.</p>
+        </section>
+        <hr>
+        <section id="manner">
+            <h2 class="bonmun">각 나라별 다도 예절</h2>
+            <ul>
+                <li> 한국 : 다례(茶禮) <img src="dado_korea.jpg" alt="한다"> <br> '차를 대하는 예절'이라는 뜻이다. 고려 시대에 불교를 중심으로 크게 발전했고, 조선 시대에 잠시 쇠퇴했다가 후기에 정약용, 초의선사 등을 통해 다시 살아났다. 형식에 얽매이기보다는 손님을 배려하며 편안하고 자연스럽게 차를 우리는 것을 중요하게 여긴다. 한국 녹차는 찻잎을 볶아서(덖어서) 만들기 때문에 구수한 맛이 나고, 물 온도에 덜 민감하다.</li>
+                <li> 일본 : 다도(茶道) <img src="dado_japam.jpg" alt="일다"> 16세기 후반 센노 리큐가 말차를 중심으로 정립했다고 알려져 있다. 사무라이 예절의 영향을 받아 매우 공손한 예의와 정해진 순서를 철저히 지키는 것이 특징이다. 대표적인 정신은 '일기일회(一期一會)'로, 차를 나누는 만남을 평생 단 한 번뿐인 것처럼 소중히 여기라는 뜻이다. 차를 받으면 바로 마시지 않고 찻잔을 두어 번 돌린 뒤 마시고, 입이 닿은 부분을 닦은 다음 감사의 말을 전한다.</li>
+                <li> 중국 : 다예(茶藝) <img src="dado_china.jpg" alt="중다"> 차의 '예술성'에 주목한 이름이다. 우롱차, 보이차, 홍차 등 다양한 차를 일상적으로 즐기기 때문에 엄격한 의식보다는 차 자체의 향과 맛을 탐구하는 데 집중한다. 차를 맛보기 전에 '문향배'라는 긴 잔으로 향을 먼저 맡는 것이 특징이다. 30mL 정도의 작은 찻잔을 사용한다.</li>
+            </ul>
+        </section>
+        <section>
+            <h2 class="bonmun">차의 종류</h2>
+            <div>
+            <select onchange="showTea(this.value)">
+            <option value="nock.jpg">녹차</option>
+            <option value="hong.jpg">홍차</option>
+            <option value="urong.jpg">우롱차</option>
+            <option value="matcha.jpg">말차</option>
+            <option value="boycha.jpg">보이차</option>
+        </select>
+            <img id="cha" src="nock.jpg">
+            </div>
+        </section>
+    </main>
+
+    <aside class="nayong">
+        <h3>관련 링크</h3>
+        <ul>
+            <li><a href="https://ko.wikipedia.org/wiki/%EB%8B%A4%EB%8F%84_(%EC%9D%BC%EB%B3%B8)" target="_blank">다도 - 위키백과</a></li>
+            <li><a href="https://encykorea.aks.ac.kr/Article/E0013419" target="_blank">다도 - 한국민족문화대백과사전</a></li>
+        </ul>
+    </aside>
+
+    <hr>
+    <footer>
+        <p>제작: 박윤서</p>
+    </footer>
+</body>
+</html>

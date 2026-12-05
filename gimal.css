@@ -1,0 +1,64 @@
+
+@font-face {
+  font-family: 'Shilla';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2206-02@1.0/Shilla_CultureM-Medium.woff2') format('woff2');
+  font-weight: 1000;
+  font-display: swap;
+}
+
+
+#title {
+  font-family: 'Shilla', serif;
+  color: #ffffff;
+  font-size:50px;
+}
+
+.bonmun {
+  font-family: 'Shilla', serif;
+  color: #000000;
+  font-size:30px;
+}
+
+.nayong {
+  font-family: 'GounBatang', serif;
+  color: #000000;
+  font-size:20px;
+}
+
+ul {
+  font-family: 'GounBatang', serif;
+  color: #000000;
+  font-size:20px;
+}
+
+@font-face {
+    font-family: 'GounBatang';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/GowunBatang-Regular.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+
+body {
+  background-color: #287e49;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+a {
+  color: #2a7a37;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #8f4d93;
+}
+
+img {
+  width: 100%;
+  border-radius: 10px;
+}
